@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
                     <Link to="/" className="flex items-center gap-3 mb-6">
                         {/* Brand Logo of ACM UEMJ */}
                         <div className="relative w-10 h-10 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
-                            <img src="/acmlogo.png" alt="ACM UEMJ logo" className="w-full h-full object-contain" />
+                            <img src={`${import.meta.env.BASE_URL}acmlogo.png`} alt="ACM UEMJ logo" className="w-full h-full object-contain" />
                         </div>
                         <div className="flex flex-col">
                             <span className="font-display font-bold text-white tracking-wide text-sm md:text-base leading-none">
